@@ -1,0 +1,8 @@
+datos_nodered/node_modules/
+datos_nodered/.config.*.backup
+datos_nodered/.config.nodes.json
+datos_nodered/.config.users.json
+datos_nodered/.flows*.backup
+datos_nodered/lib/
+datos_nodered/.config.runtime.json
+datos_nodered/flows_cred.json
